@@ -61,4 +61,5 @@ VMI APIs are currently being developed by `BitDefender`, and in review on the ma
   - foreign mapping: ✅
   - exception injection: ✅
 
-Note: `SLAT`: _Second Level Address Translation_
+Note:
+* `SLAT`: _Second Level Address Translation_
