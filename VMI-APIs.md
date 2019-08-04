@@ -1,7 +1,5 @@
 This page summarize the state of VMI API currently provided by the hypervisors
 
-Note: `SLAT`: _Second Level Address Translation_
-
 # Xen
 
 VMI APIs are available upstream since Xen 4.1
@@ -62,3 +60,5 @@ VMI APIs are currently being developed by `BitDefender`, and in review on the ma
 - Utilities:
   - foreign mapping: ✅
   - exception injection: ✅
+
+Note: `SLAT`: _Second Level Address Translation_
