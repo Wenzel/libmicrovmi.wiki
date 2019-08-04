@@ -1,5 +1,7 @@
 This page summarize the state of VMI API currently provided by the hypervisors
 
+Note: `SLAT`: _Second Level Address Translation_
+
 # Xen
 
 VMI APIs are available upstream since Xen 4.1
@@ -25,7 +27,7 @@ VMI APIs are available upstream since Xen 4.1
   - hypercalls: ✅
   - CPUID: ✅
   - memory: ✅
-  - alternate EPTs: ✅
+  - alternate SLAT: ✅
 - Utilities:
   - foreign mapping: ✅
   - exception injection: ✅
@@ -56,7 +58,7 @@ VMI APIs are currently being developed by `BitDefender`, and in review on the ma
   - hypercalls: ✅
   - CPUID: ❌
   - memory: ✅
-  - alternate EPTs: ❌
+  - alternate SLAT: ❌
 - Utilities:
   - foreign mapping: ✅
   - exception injection: ✅
